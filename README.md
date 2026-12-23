@@ -1,9 +1,9 @@
-﻿# AI-Based Intelligent Image Processing and Analysis System
+﻿# 🎓AI-Based Intelligent Image Processing and Analysis System
 
 ### Digital Image Processing | Subject Code: DSC4019
 
 **Project Title:** Brain MRI Image Enhancement and Restoration
-## ðŸš€ Live Application
+##  🚀 Live Application
 
 **Try the Project:** [Brain MRI Image Enhancement and Restoration](https://brain-mri-image-restoration-thyq8z5mx7m8lvlvhyivcd.streamlit.app/)
 
