@@ -1,11 +1,11 @@
-# AI-Based Intelligent Image Processing and Analysis System
+﻿# AI-Based Intelligent Image Processing and Analysis System
 
 ### Digital Image Processing | Subject Code: DSC4019
 
 **Project Title:** Brain MRI Image Enhancement and Restoration
-## 🚀 Live Application
+## ðŸš€ Live Application
 
-**Try the Project:** [Brain MRI Image Enhancement and Restoration](YOUR_STREAMLIT_APP_URL)
+**Try the Project:** [Brain MRI Image Enhancement and Restoration](https://brain-mri-image-restoration-thyq8z5mx7m8lvlvhyivcd.streamlit.app/)
 
 The application is deployed using Streamlit Community Cloud.
 
@@ -31,7 +31,7 @@ Source: https://www.kaggle.com/datasets/emiryiitaydn/brain-mri-super-resolution
 
 - LQ images: 5,800
 - HQ images: 5,800
-- Image dimensions: 128 × 128
+- Image dimensions: 128 Ã— 128
 - Image type: Grayscale
 - Matched pairs: 5,800
 
@@ -90,3 +90,4 @@ python -m streamlit run src/app.py
 ## Disclaimer
 
 This is an academic Digital Image Processing project intended for educational and research demonstration only. It is not intended for clinical diagnosis or medical decision-making.
+
