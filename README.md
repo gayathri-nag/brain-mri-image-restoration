@@ -3,6 +3,11 @@
 ### Digital Image Processing | Subject Code: DSC4019
 
 **Project Title:** Brain MRI Image Enhancement and Restoration
+## 🚀 Live Application
+
+**Try the Project:** [Brain MRI Image Enhancement and Restoration](YOUR_STREAMLIT_APP_URL)
+
+The application is deployed using Streamlit Community Cloud.
 
 ## Project Overview
 
